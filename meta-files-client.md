@@ -10,7 +10,7 @@ Here the main .exe install is located.
 General configurations of the software. The for each project a "Config" and a "Language" file seem to be defined.\
 For both types a "Default.json" file exists, which appearently contains the basic setup information.  The other Config and Language files contain project-specific definitions.\
 
-* The File C:\Users\FW\AppData\Local\Programs\idai-field-client\resources\config\Config-Default.json is the critical file and will be replaced by the customized file, when established. 
+* The File C:\Users\FW\AppData\Local\Programs\idai-field-client\resources\config\Config-Default.json is one of the critical file and will be replaced by the customized file, when established. New entries and changes to the basic set of forms are marked by a '*' in the form view in the client.
 
 * C:\Users\FW\AppData\Local\Programs\idai-field-client\resources\config\Core\
 Contains the translations of labels and other software features in different languages.
