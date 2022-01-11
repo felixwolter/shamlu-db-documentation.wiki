@@ -15,4 +15,6 @@ General configurations of the software.
 * C:\Users\FW\AppData\Roaming\idai-field-client\
 This folder seems to contain the more general setup of the client (user etc?)
 
+***
+
 The two local folders were shared as gits on felixwolter github account
