@@ -7,7 +7,11 @@ Seems to contain most of the general resource files e.g. lists and forms?
 Here the main .exe install is located.
 
 * C:\Users\FW\AppData\Local\Programs\idai-field-client\resources\config\
-General configurations of the software.
+General configurations of the software. The for each project a "Config" and a "Language" file seem to be defined.\
+For both types a "Default.json" file exists, which appearently contains the basic setup information.  
+
+* C:\Users\FW\AppData\Local\Programs\idai-field-client\resources\config\Order.json\
+
 
 
 ***
