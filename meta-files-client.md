@@ -5,3 +5,5 @@ Seems to contain most of the general resource files e.g. lists and forms?
 
 * C:\Users\FW\AppData\Roaming\idai-field-client\
 This folder seems to contain the more general setup of the client (user etc?)
+
+The two local folders were shared as gits on felixwolter github account
