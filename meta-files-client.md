@@ -6,7 +6,7 @@ two local folders are relevant for changes to the general setup of idai.field
 Seems to contain most of the general resource files e.g. lists and forms?
 Here the main .exe install is located.
 
-** C:\Users\FW\AppData\Local\Programs\idai-field-client\resources\config
+* C:\Users\FW\AppData\Local\Programs\idai-field-client\resources\config\
 General configurations of the software.
 
 
