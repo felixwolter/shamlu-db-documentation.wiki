@@ -1,1 +1,1 @@
-Shamlu Arachaeological Mission
+Shamlu Archaeological Mission
